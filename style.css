@@ -1,0 +1,65 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+.Container {
+  margin: 40px;
+  border: 2px solid lightgray;
+  width: 80vw;
+  height: 75vh;
+  border-radius: 10px;
+  background-color: white;
+}
+
+img {
+  height: 30vh;
+  width: 75vw;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+span {
+  font-size: 13px;
+  padding: 8px;
+  opacity: 0.5;
+}
+.boxes {
+  margin: 10px;
+}
+
+.smallbox {
+  margin-left: 15px;
+  border: 2px solid lightgray;
+  border-radius: 15px;
+}
+
+h1 {
+  margin: 20px;
+  font-style:;
+}
+
+p {
+  overflow-wrap: break-word;
+  margin: 20px;
+  line-height: 1.5;
+  color: darkgray;
+}
+
+.btn {
+  text-align: center;
+}
+
+button {
+  background-color: lightblue;
+  color: blue;
+  border: none;
+  padding: 20px;
+  margin: 10px;
+  font-size: 15px;
+  border-radius: 30px;
+}
